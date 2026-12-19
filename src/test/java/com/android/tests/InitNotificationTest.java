@@ -7,7 +7,7 @@ import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
 import org.testng.annotations.Test;
 
-import com.android.manage.driver.DriverManage_Local;
+import com.android.manage.driver.DriverManage;
 import com.android.screens.Max_HomeScreen;
 import com.android.screens.Max_InitialNotification;
 
@@ -19,7 +19,7 @@ public class InitNotificationTest {
 
     @BeforeMethod
     public void setDriverConfig() throws MalformedURLException {
-        driver = DriverManage_Local.getDriver();
+        driver = DriverManage.getDriver();
         initNotif = new Max_InitialNotification(driver);
 
     }
@@ -52,6 +52,6 @@ public class InitNotificationTest {
     }
     @AfterMethod
     public void tearDriver() {
-    	DriverManage_Local.tearDriver();
+    	DriverManage.tearDriver();
     }
 }
