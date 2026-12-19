@@ -1,17 +1,61 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-12-18T02:57:05 IST" name="Default suite" finished-at="2026-12-18T02:57:35 IST" duration-ms="30504">
+  <suite started-at="2026-12-19T23:45:54 IST" name="Default suite" finished-at="2026-12-19T23:46:31 IST" duration-ms="36853">
     <groups>
     </groups>
-    <test started-at="2026-12-18T02:57:05 IST" name="Default test" finished-at="2026-12-18T02:57:35 IST" duration-ms="30504">
-      <class name="com.orange.tests.Orange_LoginTest">
-        <test-method signature="orangeLoginTest()[pri:0, instance:com.orange.tests.Orange_LoginTest@2a693f59]" started-at="2026-12-18T02:57:05 IST" name="orangeLoginTest" finished-at="2026-12-18T02:57:35 IST" duration-ms="30429" status="PASS">
+    <test started-at="2026-12-19T23:45:54 IST" name="Default test" finished-at="2026-12-19T23:46:31 IST" duration-ms="36853">
+      <class name="com.android.tests.InitNotificationTest">
+        <test-method is-config="true" signature="setDriverConfig()[pri:0, instance:com.android.tests.InitNotificationTest@43195e57]" started-at="2026-12-19T23:45:54 IST" name="setDriverConfig" finished-at="2026-12-19T23:45:59 IST" duration-ms="5353" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- orangeLoginTest -->
-      </class> <!-- com.orange.tests.Orange_LoginTest -->
+        </test-method> <!-- setDriverConfig -->
+        <test-method signature="verifyNotificationAllowTest()[pri:0, instance:com.android.tests.InitNotificationTest@43195e57]" started-at="2026-12-19T23:45:59 IST" name="verifyNotificationAllowTest" finished-at="2026-12-19T23:46:05 IST" duration-ms="6081" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNotificationAllowTest -->
+        <test-method is-config="true" signature="tearDriver()[pri:0, instance:com.android.tests.InitNotificationTest@43195e57]" started-at="2026-12-19T23:46:05 IST" name="tearDriver" finished-at="2026-12-19T23:46:06 IST" duration-ms="452" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDriver -->
+        <test-method is-config="true" signature="setDriverConfig()[pri:0, instance:com.android.tests.InitNotificationTest@43195e57]" started-at="2026-12-19T23:46:06 IST" name="setDriverConfig" finished-at="2026-12-19T23:46:10 IST" duration-ms="4343" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setDriverConfig -->
+        <test-method signature="verifyNotificationIconPresentTest()[pri:0, instance:com.android.tests.InitNotificationTest@43195e57]" started-at="2026-12-19T23:46:10 IST" name="verifyNotificationIconPresentTest" finished-at="2026-12-19T23:46:12 IST" duration-ms="2264" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNotificationIconPresentTest -->
+        <test-method is-config="true" signature="tearDriver()[pri:0, instance:com.android.tests.InitNotificationTest@43195e57]" started-at="2026-12-19T23:46:12 IST" name="tearDriver" finished-at="2026-12-19T23:46:13 IST" duration-ms="456" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDriver -->
+        <test-method is-config="true" signature="setDriverConfig()[pri:0, instance:com.android.tests.InitNotificationTest@43195e57]" started-at="2026-12-19T23:46:13 IST" name="setDriverConfig" finished-at="2026-12-19T23:46:18 IST" duration-ms="5205" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setDriverConfig -->
+        <test-method signature="verifyNotificationNotAllowTest()[pri:0, instance:com.android.tests.InitNotificationTest@43195e57]" started-at="2026-12-19T23:46:18 IST" name="verifyNotificationNotAllowTest" finished-at="2026-12-19T23:46:23 IST" duration-ms="5600" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNotificationNotAllowTest -->
+        <test-method is-config="true" signature="tearDriver()[pri:0, instance:com.android.tests.InitNotificationTest@43195e57]" started-at="2026-12-19T23:46:23 IST" name="tearDriver" finished-at="2026-12-19T23:46:24 IST" duration-ms="444" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDriver -->
+        <test-method is-config="true" signature="setDriverConfig()[pri:0, instance:com.android.tests.InitNotificationTest@43195e57]" started-at="2026-12-19T23:46:24 IST" name="setDriverConfig" finished-at="2026-12-19T23:46:28 IST" duration-ms="4298" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setDriverConfig -->
+        <test-method signature="verifyNotificationTextPresentTest()[pri:0, instance:com.android.tests.InitNotificationTest@43195e57]" started-at="2026-12-19T23:46:28 IST" name="verifyNotificationTextPresentTest" finished-at="2026-12-19T23:46:30 IST" duration-ms="1904" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyNotificationTextPresentTest -->
+        <test-method is-config="true" signature="tearDriver()[pri:0, instance:com.android.tests.InitNotificationTest@43195e57]" started-at="2026-12-19T23:46:30 IST" name="tearDriver" finished-at="2026-12-19T23:46:31 IST" duration-ms="400" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDriver -->
+      </class> <!-- com.android.tests.InitNotificationTest -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
