@@ -37,20 +37,28 @@ public class Max_InitialNotification extends AndroidActions {
 
     // ############## Action Methods ##################
 
+    /**
+     * @return boolean true if element present
+     * 
+     */
     public boolean verifyNotificationIcon() {
+    	System.out.println("Icon present validation");
         return verifyElementPresentAction(notifIcon, driver);
     }
 
     public String verifyNotificationText() {
+    	System.out.println("Notification text present validation");
         return getVisibleTextAction(notifText, driver);
     }
 
     public Max_HomeScreen clickOnAllowButton() {
+    	System.out.println("Allow Button Clicking");
         tapOnElementAction(allowButton, driver);
         return new Max_HomeScreen(driver);
     }
 
     public Max_HomeScreen clickOnDontAllowButton() {
+    	System.out.println("Dont allow button clicking");
         tapOnElementAction(dontAllowButton, driver);
         return new Max_HomeScreen(driver);
     }
